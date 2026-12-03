@@ -1,70 +1,4 @@
 {
-  "2026-11-23": {
-    "NVIDIA概念股": {
-      "Score": 178,
-      "Mentions": 42
-    },
-    "台積電 (2330)": {
-      "Score": 30,
-      "Mentions": 7
-    },
-    "中華電 (2412)": {
-      "Score": 20,
-      "Mentions": 4
-    },
-    "華電 (1603)": {
-      "Score": 20,
-      "Mentions": 4
-    },
-    "台光電 (2383)": {
-      "Score": 10,
-      "Mentions": 2
-    },
-    "長榮 (2603)": {
-      "Score": 8,
-      "Mentions": 4
-    },
-    "台勝科 (3532)": {
-      "Score": 7,
-      "Mentions": 1
-    },
-    "川寶 (1595)": {
-      "Score": 7,
-      "Mentions": 2
-    },
-    "景碩 (3189)": {
-      "Score": 5,
-      "Mentions": 1
-    },
-    "環球晶 (6488)": {
-      "Score": 5,
-      "Mentions": 1
-    },
-    "儒鴻 (1476)": {
-      "Score": 5,
-      "Mentions": 1
-    },
-    "創意 (3443)": {
-      "Score": 5,
-      "Mentions": 1
-    },
-    "台玻 (1802)": {
-      "Score": 5,
-      "Mentions": 1
-    },
-    "三商 (2905)": {
-      "Score": 5,
-      "Mentions": 1
-    },
-    "全台 (3038)": {
-      "Score": 3,
-      "Mentions": 1
-    },
-    "華邦電 (2344)": {
-      "Score": 3,
-      "Mentions": 1
-    }
-  },
   "2026-11-24": {
     "晶豪科 (3006)": {
       "Score": 139,
@@ -841,6 +775,168 @@
       "Mentions": 2
     },
     "南亞科 (2408)": {
+      "Score": 5,
+      "Mentions": 1
+    }
+  },
+  "2026-12-03": {
+    "台積電 (2330)": {
+      "Score": 1309,
+      "Mentions": 362
+    },
+    "川寶 (1595)": {
+      "Score": 64,
+      "Mentions": 14
+    },
+    "技嘉 (2376)": {
+      "Score": 31,
+      "Mentions": 7
+    },
+    "台玻 (1802)": {
+      "Score": 26,
+      "Mentions": 10
+    },
+    "禾伸堂 (3026)": {
+      "Score": 22,
+      "Mentions": 6
+    },
+    "大立光 (3008)": {
+      "Score": 17,
+      "Mentions": 4
+    },
+    "華通 (2313)": {
+      "Score": 17,
+      "Mentions": 4
+    },
+    "富喬 (1815)": {
+      "Score": 16,
+      "Mentions": 4
+    },
+    "南亞 (1303)": {
+      "Score": 15,
+      "Mentions": 3
+    },
+    "華碩 (2357)": {
+      "Score": 15,
+      "Mentions": 3
+    },
+    "台塑化 (6505)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "台塑 (1301)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "泰山 (1218)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "廣達 (2382)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "緯穎 (6669)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "華新 (1605)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "華新科 (2492)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "聯茂 (6213)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "碩禾 (3691)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "第一金 (2892)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "時報 (8923)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "康舒 (6282)": {
+      "Score": 9,
+      "Mentions": 3
+    },
+    "訊達 (6140)": {
+      "Score": 9,
+      "Mentions": 4
+    },
+    "永豐金 (2890)": {
+      "Score": 8,
+      "Mentions": 3
+    },
+    "中華 (2204)": {
+      "Score": 8,
+      "Mentions": 2
+    },
+    "聚陽 (1477)": {
+      "Score": 7,
+      "Mentions": 2
+    },
+    "兆赫 (2485)": {
+      "Score": 7,
+      "Mentions": 2
+    },
+    "大成鋼 (2027)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "地心引力 (3629)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "六角 (2732)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "儒鴻 (1476)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "天剛 (5310)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "聯發科 (2454)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "皇翔 (2545)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "智邦 (2345)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "啟碁 (6285)": {
+      "Score": 5,
+      "Mentions": 2
+    },
+    "聯亞 (3081)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "宇隆 (2233)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "穩懋 (3105)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "大世科 (8099)": {
       "Score": 5,
       "Mentions": 1
     }
