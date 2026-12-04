@@ -5,3 +5,8 @@ unmatched_comments.txt
 .DS_Store
 signal-dashboard/node_modules/
 signal-dashboard/dist/
+
+# backup sidekicks (both dash & underscore separators)
+*.bak-*
+*.bak_*
+*.bak
