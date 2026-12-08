@@ -1,46 +1,4 @@
 {
-  "2026-11-25": {
-    "NVIDIA概念股": {
-      "Score": 60,
-      "Mentions": 13
-    },
-    "台積電 (2330)": {
-      "Score": 16,
-      "Mentions": 4
-    },
-    "聯電 (2303)": {
-      "Score": 10,
-      "Mentions": 2
-    },
-    "川寶 (1595)": {
-      "Score": 10,
-      "Mentions": 2
-    },
-    "晶豪科 (3006)": {
-      "Score": 8,
-      "Mentions": 2
-    },
-    "聯發科 (2454)": {
-      "Score": 5,
-      "Mentions": 1
-    },
-    "神準 (3558)": {
-      "Score": 5,
-      "Mentions": 1
-    },
-    "和大 (1536)": {
-      "Score": 5,
-      "Mentions": 2
-    },
-    "元大台灣50 (0050)": {
-      "Score": 5,
-      "Mentions": 1
-    },
-    "大成 (1210)": {
-      "Score": 5,
-      "Mentions": 1
-    }
-  },
   "2026-11-26": {
     "台積電 (2330)": {
       "Score": 540,
@@ -1009,6 +967,168 @@
       "Mentions": 1
     },
     "安集 (6477)": {
+      "Score": 5,
+      "Mentions": 1
+    }
+  },
+  "2026-12-08": {
+    "台積電 (2330)": {
+      "Score": 148,
+      "Mentions": 32
+    },
+    "聯發科 (2454)": {
+      "Score": 76,
+      "Mentions": 19
+    },
+    "儒鴻 (1476)": {
+      "Score": 28,
+      "Mentions": 6
+    },
+    "德律 (3030)": {
+      "Score": 27,
+      "Mentions": 6
+    },
+    "霹靂 (8450)": {
+      "Score": 20,
+      "Mentions": 6
+    },
+    "南港 (2101)": {
+      "Score": 20,
+      "Mentions": 4
+    },
+    "巧新 (1563)": {
+      "Score": 17,
+      "Mentions": 4
+    },
+    "鴻海 (2317)": {
+      "Score": 15,
+      "Mentions": 3
+    },
+    "聯茂 (6213)": {
+      "Score": 15,
+      "Mentions": 3
+    },
+    "普鴻 (6590)": {
+      "Score": 15,
+      "Mentions": 3
+    },
+    "智邦 (2345)": {
+      "Score": 15,
+      "Mentions": 3
+    },
+    "全台 (3038)": {
+      "Score": 14,
+      "Mentions": 4
+    },
+    "群聯 (8299)": {
+      "Score": 13,
+      "Mentions": 2
+    },
+    "南亞科 (2408)": {
+      "Score": 11,
+      "Mentions": 3
+    },
+    "南亞 (1303)": {
+      "Score": 11,
+      "Mentions": 3
+    },
+    "穩懋 (3105)": {
+      "Score": 11,
+      "Mentions": 4
+    },
+    "技嘉 (2376)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "川寶 (1595)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "聯詠 (3034)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "瓦城 (2729)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "兆豐金 (2886)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "創新服務 (7828)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "全國 (9937)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "全國電 (6281)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "德微 (3675)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "台端 (3432)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "台達電 (2308)": {
+      "Score": 9,
+      "Mentions": 3
+    },
+    "創意 (3443)": {
+      "Score": 9,
+      "Mentions": 3
+    },
+    "欣興 (3037)": {
+      "Score": 8,
+      "Mentions": 2
+    },
+    "力旺 (3529)": {
+      "Score": 8,
+      "Mentions": 1
+    },
+    "大立光 (3008)": {
+      "Score": 8,
+      "Mentions": 2
+    },
+    "全家 (5903)": {
+      "Score": 7,
+      "Mentions": 2
+    },
+    "台塑化 (6505)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "台塑 (1301)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "立端 (6245)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "皇翔 (2545)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "洋基工程 (6691)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "望隼 (4771)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "天品 (6199)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "原相 (3227)": {
       "Score": 5,
       "Mentions": 1
     }
