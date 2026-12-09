@@ -973,8 +973,8 @@
   },
   "2026-12-08": {
     "台積電 (2330)": {
-      "Score": 148,
-      "Mentions": 32
+      "Score": 162,
+      "Mentions": 34
     },
     "聯發科 (2454)": {
       "Score": 76,
@@ -1033,8 +1033,8 @@
       "Mentions": 3
     },
     "穩懋 (3105)": {
-      "Score": 11,
-      "Mentions": 4
+      "Score": 36,
+      "Mentions": 9
     },
     "技嘉 (2376)": {
       "Score": 10,
@@ -1130,6 +1130,138 @@
     },
     "原相 (3227)": {
       "Score": 5,
+      "Mentions": 1
+    },
+    "大成鋼 (2027)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "聯電 (2303)": {
+      "Score": 8,
+      "Mentions": 2
+    },
+    "華新科 (2492)": {
+      "Score": 8,
+      "Mentions": 2
+    },
+    "華新 (1605)": {
+      "Score": 8,
+      "Mentions": 2
+    },
+    "緯創 (3231)": {
+      "Score": 8,
+      "Mentions": 1
+    },
+    "大成 (1210)": {
+      "Score": 7,
+      "Mentions": 1
+    },
+    "第一金 (2892)": {
+      "Score": 7,
+      "Mentions": 1
+    },
+    "中華電 (2412)": {
+      "Score": 7,
+      "Mentions": 1
+    },
+    "華電 (1603)": {
+      "Score": 7,
+      "Mentions": 1
+    },
+    "中磊 (5388)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "南仁湖 (5905)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "驊陞 (6272)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "彰源 (2030)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "康霈* (6919)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "微程式 (7721)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "東訊 (2321)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "威強電 (3022)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "聚陽 (1477)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "視陽 (6782)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "光環 (3234)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "元太 (8069)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "微星 (2377)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "大聯大 (3702)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "鳳凰 (5706)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "大國鋼 (8415)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "地心引力 (3629)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "國統 (8936)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "矽格 (6257)": {
+      "Score": 3,
+      "Mentions": 1
+    },
+    "南茂 (8150)": {
+      "Score": 3,
+      "Mentions": 1
+    },
+    "頎邦 (6147)": {
+      "Score": 3,
+      "Mentions": 1
+    },
+    "欣銓 (3264)": {
+      "Score": 3,
+      "Mentions": 1
+    },
+    "晶技 (3042)": {
+      "Score": 3,
+      "Mentions": 1
+    },
+    "嘉基 (6715)": {
+      "Score": 3,
       "Mentions": 1
     }
   }
