@@ -1,18 +1,18 @@
 {
-  "FearGreedIndex": 42,
-  "PanicIndex": 23,
-  "TotalCommentsParsed": 4576,
+  "FearGreedIndex": 36,
+  "PanicIndex": 20,
+  "TotalCommentsParsed": 3857,
   "TAIEXSummary": {
-    "TAIEX": "36,102.06",
-    "Change": "-926.11",
-    "ChangePercent": "-2.50%",
-    "Date": "20261215"
+    "TAIEX": "36,866.52",
+    "Change": "+764.46",
+    "ChangePercent": "+2.12%",
+    "Date": "20261216"
   },
   "TAIEXIntradayTrend": {
-    "早盤開盤": 36282.21,
-    "盤中震盪": 36262.42,
-    "尾盤收盤": 36102.06,
-    "盤後夜間": 36102.06
+    "早盤開盤": 35667.94,
+    "盤中震盪": 35549.62,
+    "尾盤收盤": 36866.52,
+    "盤後夜間": 36866.52
   },
   "RealInstitutionalStats": {
     "ForeignBuyCount": 395,
@@ -35,9 +35,9 @@
         "net": 9436
       }
     ],
-    "TrustBuyCount": 76,
-    "TrustSellCount": 153,
-    "TrustTotalNet": -59431,
+    "TrustBuyCount": 79,
+    "TrustSellCount": 152,
+    "TrustTotalNet": -60239,
     "TrustTopBuy": [
       {
         "name": "台新新光金",
@@ -57,14 +57,14 @@
     ],
     "Amounts": {
       "Foreign": {
-        "buy": "2520.49億",
-        "sell": "2610.26億",
+        "buy": "2575.21億",
+        "sell": "2664.98億",
         "net": "-89.77億"
       },
       "Trust": {
-        "buy": "117.63億",
-        "sell": "331.62億",
-        "net": "-213.99億"
+        "buy": "149.22億",
+        "sell": "347.93億",
+        "net": "-198.70億"
       },
       "Dealer": {
         "buy": "84.22億",
@@ -74,212 +74,223 @@
         "hedge_net": "-1.86億"
       },
       "Total": {
-        "buy": "2722.34億",
-        "sell": "3020.77億",
-        "net": "-298.43億"
+        "buy": "2808.66億",
+        "sell": "3091.79億",
+        "net": "-283.14億"
       }
     }
   },
   "MarginSummary": {
-    "MarginBalance": "4196.54億",
-    "MarginDiff": "-41.70億",
-    "MarginSharesDiff": -28585,
-    "ShortSharesDiff": 12233,
-    "Notice": "(資料日期: 20261214，今日結算中)"
+    "MarginBalance": "4180.46億",
+    "MarginDiff": "-16.08億",
+    "MarginSharesDiff": -6396,
+    "ShortSharesDiff": -11748,
+    "Notice": "(資料日期: 20261215，今日結算中)"
   },
   "SectorAlerts": [
     {
       "theme": "💡 CPO矽光子",
-      "type": "drop",
-      "avgChange": "-3.67%",
-      "alert": "💥 族群重挫跳水",
+      "type": "surge",
+      "avgChange": "-0.67%",
+      "alert": "🚀 族群齊揚強攻",
       "topStocks": [
-        "訊芯-KY (6451): $185.00 (-5.13%)",
-        "光聖 (6442): $826.00 (-5.06%)",
-        "聯鈞 (3450): $239.50 (-4.01%)"
+        "聯茂 (6213): $470.50 (+9.93%)",
+        "光聖 (6442): $868.00 (+5.08%)",
+        "訊芯-KY (6451): $191.50 (+3.51%)"
       ]
     },
     {
       "theme": "⚡ CoWoS先進封裝",
-      "type": "drop",
-      "avgChange": "-3.50%",
-      "alert": "💥 族群重挫跳水",
+      "type": "hot",
+      "avgChange": "-1.73%",
+      "alert": "🔥 資金社群熱議",
       "topStocks": [
-        "中砂 (1560): $599.00 (-4.62%)",
-        "辛耘 (3583): $350.50 (-3.44%)",
-        "台積電 (2330): $2,000.00 (-2.44%)"
+        "弘塑 (3131): $1170.00 (-6.40%)",
+        "辛耘 (3583): $360.00 (+2.71%)",
+        "萬潤 (6187): $672.00 (-1.61%)"
       ]
     },
     {
       "theme": "🤖 AI伺服器/散熱",
-      "type": "drop",
-      "avgChange": "-2.98%",
-      "alert": "💥 族群重挫跳水",
+      "type": "surge",
+      "avgChange": "+3.66%",
+      "alert": "🚀 族群齊揚強攻",
       "topStocks": [
-        "奇鋐 (3017): $2,205.00 (-5.57%)",
-        "緯創 (3231): $141.00 (-3.75%)",
-        "建準 (2421): $114.00 (-2.98%)"
+        "緯穎 (6669): $1,505.00 (+9.85%)",
+        "技嘉 (2376): $221.50 (+8.58%)",
+        "奇鋐 (3017): $2,360.00 (+7.03%)"
       ]
     },
     {
-      "theme": "✈️ 航空雙雄",
-      "type": "drop",
-      "avgChange": "-2.81%",
-      "alert": "💥 族群重挫跳水",
+      "theme": "🔌 重電與綠能",
+      "type": "surge",
+      "avgChange": "+4.53%",
+      "alert": "🚀 族群齊揚強攻",
       "topStocks": [
-        "長榮航 (2618): $43.35 (-3.34%)",
-        "華航 (2610): $21.50 (-3.15%)",
-        "星宇航空 (2646): $17.75 (-1.93%)"
+        "華城 (1519): $531.00 (+9.94%)",
+        "亞力 (1514): $71.20 (+3.94%)",
+        "士電 (1503): $160.50 (+3.88%)"
       ]
     },
     {
-      "theme": "🏦 金控指標",
+      "theme": "🦾 機器人概念",
+      "type": "surge",
+      "avgChange": "+1.10%",
+      "alert": "🚀 族群齊揚強攻",
+      "topStocks": [
+        "大銀微系統 (4576): $238.50 (+9.91%)",
+        "時碩工業 (4566): $64.00 (+0.31%)",
+        "所羅門 (2359): $98.60 (-0.10%)"
+      ]
+    },
+    {
+      "theme": "🚢 貨櫃航運",
       "type": "drop",
-      "avgChange": "-2.39%",
+      "avgChange": "-2.62%",
       "alert": "💥 族群重挫跳水",
       "topStocks": [
-        "第一金 (2892): $34.25 (-3.52%)",
-        "中信金 (2891): $55.30 (-3.32%)",
-        "國泰金 (2882): $90.60 (-3.10%)"
+        "萬海 (2615): $93.00 (-5.01%)",
+        "長榮 (2603): $243.50 (-1.42%)",
+        "陽明 (2609): $55.70 (-1.42%)"
       ]
     },
     {
       "theme": "📱 IC設計",
-      "type": "drop",
-      "avgChange": "-1.87%",
-      "alert": "💥 族群重挫跳水",
+      "type": "surge",
+      "avgChange": "+6.55%",
+      "alert": "🚀 族群齊揚強攻",
       "topStocks": [
-        "瑞昱 (2379): $629.00 (-4.26%)",
-        "達發 (6526): $702.00 (-3.17%)",
-        "聯發科 (2454): $3,355.00 (-2.75%)"
+        "創意 (3443): $6,605.00 (+9.99%)",
+        "世芯-KY (3661): $4,495.00 (+9.90%)",
+        "達發 (6526): $758.00 (+7.98%)"
       ]
     }
   ],
   "ThemeStats": [
     {
-      "Theme": "🦾 機器人概念",
-      "AvgChange": "+1.29%",
-      "AvgChangeVal": 1.29,
-      "Alert": "⚖️ 平穩震盪",
-      "UpCount": 3,
-      "DownCount": 2,
-      "Mentions": 0,
+      "Theme": "📱 IC設計",
+      "AvgChange": "+6.55%",
+      "AvgChangeVal": 6.55,
+      "Alert": "🚀 族群齊揚強攻",
+      "UpCount": 6,
+      "DownCount": 0,
+      "Mentions": 5,
       "TopStocks": [
-        "羅昇 (8374) (+5.97%)",
-        "所羅門 (2359) (+2.17%)",
-        "穎漢 (4562) (+2.14%)"
+        "創意 (3443) (+9.99%)",
+        "世芯-KY (3661) (+9.90%)",
+        "達發 (6526) (+7.98%)"
       ]
     },
     {
       "Theme": "🔌 重電與綠能",
-      "AvgChange": "-1.32%",
-      "AvgChangeVal": -1.32,
-      "Alert": "⚖️ 平穩震盪",
-      "UpCount": 1,
-      "DownCount": 4,
+      "AvgChange": "+4.53%",
+      "AvgChangeVal": 4.53,
+      "Alert": "🚀 族群齊揚強攻",
+      "UpCount": 5,
+      "DownCount": 0,
       "Mentions": 0,
       "TopStocks": [
-        "上緯投控 (3708) (+0.83%)",
-        "華城 (1519) (-0.51%)",
-        "中興電 (1513) (-1.87%)"
-      ]
-    },
-    {
-      "Theme": "🚢 貨櫃航運",
-      "AvgChange": "-1.59%",
-      "AvgChangeVal": -1.59,
-      "Alert": "⚖️ 平穩震盪",
-      "UpCount": 0,
-      "DownCount": 3,
-      "Mentions": 3,
-      "TopStocks": [
-        "陽明 (2609) (-0.88%)",
-        "長榮 (2603) (-1.79%)",
-        "萬海 (2615) (-2.10%)"
-      ]
-    },
-    {
-      "Theme": "📱 IC設計",
-      "AvgChange": "-1.87%",
-      "AvgChangeVal": -1.87,
-      "Alert": "💥 族群重挫跳水",
-      "UpCount": 2,
-      "DownCount": 4,
-      "Mentions": 10,
-      "TopStocks": [
-        "世芯-KY (3661) (+1.24%)",
-        "創意 (3443) (+0.33%)",
-        "聯詠 (3034) (-2.62%)"
-      ]
-    },
-    {
-      "Theme": "🏦 金控指標",
-      "AvgChange": "-2.39%",
-      "AvgChangeVal": -2.39,
-      "Alert": "💥 族群重挫跳水",
-      "UpCount": 0,
-      "DownCount": 6,
-      "Mentions": 3,
-      "TopStocks": [
-        "兆豐金 (2886) (-0.21%)",
-        "玉山金 (2884) (-1.70%)",
-        "富邦金 (2881) (-2.49%)"
-      ]
-    },
-    {
-      "Theme": "✈️ 航空雙雄",
-      "AvgChange": "-2.81%",
-      "AvgChangeVal": -2.81,
-      "Alert": "💥 族群重挫跳水",
-      "UpCount": 0,
-      "DownCount": 3,
-      "Mentions": 0,
-      "TopStocks": [
-        "星宇航空 (2646) (-1.93%)",
-        "華航 (2610) (-3.15%)",
-        "長榮航 (2618) (-3.34%)"
+        "華城 (1519) (+9.94%)",
+        "亞力 (1514) (+3.94%)",
+        "士電 (1503) (+3.88%)"
       ]
     },
     {
       "Theme": "🤖 AI伺服器/散熱",
-      "AvgChange": "-2.98%",
-      "AvgChangeVal": -2.98,
-      "Alert": "💥 族群重挫跳水",
-      "UpCount": 0,
-      "DownCount": 7,
-      "Mentions": 2,
+      "AvgChange": "+3.66%",
+      "AvgChangeVal": 3.66,
+      "Alert": "🚀 族群齊揚強攻",
+      "UpCount": 7,
+      "DownCount": 1,
+      "Mentions": 12,
       "TopStocks": [
-        "緯穎 (6669) (-1.79%)",
-        "英業達 (2356) (-1.90%)",
-        "技嘉 (2376) (-2.39%)"
+        "緯穎 (6669) (+9.85%)",
+        "技嘉 (2376) (+8.58%)",
+        "奇鋐 (3017) (+7.03%)"
       ]
     },
     {
-      "Theme": "⚡ CoWoS先進封裝",
-      "AvgChange": "-3.50%",
-      "AvgChangeVal": -3.5,
-      "Alert": "💥 族群重挫跳水",
-      "UpCount": 0,
-      "DownCount": 3,
-      "Mentions": 81,
+      "Theme": "🦾 機器人概念",
+      "AvgChange": "+1.10%",
+      "AvgChangeVal": 1.1,
+      "Alert": "🚀 族群齊揚強攻",
+      "UpCount": 2,
+      "DownCount": 4,
+      "Mentions": 0,
       "TopStocks": [
-        "台積電 (2330) (-2.44%)",
-        "辛耘 (3583) (-3.44%)",
-        "中砂 (1560) (-4.62%)"
+        "大銀微系統 (4576) (+9.91%)",
+        "時碩工業 (4566) (+0.31%)",
+        "所羅門 (2359) (-0.10%)"
+      ]
+    },
+    {
+      "Theme": "✈️ 航空雙雄",
+      "AvgChange": "+0.58%",
+      "AvgChangeVal": 0.58,
+      "Alert": "⚖️ 平穩震盪",
+      "UpCount": 1,
+      "DownCount": 1,
+      "Mentions": 0,
+      "TopStocks": [
+        "長榮航 (2618) (+2.31%)",
+        "華航 (2610) (0.00%)",
+        "星宇航空 (2646) (-0.56%)"
+      ]
+    },
+    {
+      "Theme": "🏦 金控指標",
+      "AvgChange": "+0.55%",
+      "AvgChangeVal": 0.55,
+      "Alert": "⚖️ 平穩震盪",
+      "UpCount": 3,
+      "DownCount": 3,
+      "Mentions": 10,
+      "TopStocks": [
+        "富邦金 (2881) (+4.26%)",
+        "第一金 (2892) (+0.73%)",
+        "國泰金 (2882) (+0.22%)"
       ]
     },
     {
       "Theme": "💡 CPO矽光子",
-      "AvgChange": "-3.67%",
-      "AvgChangeVal": -3.67,
+      "AvgChange": "-0.67%",
+      "AvgChangeVal": -0.67,
+      "Alert": "🚀 族群齊揚強攻",
+      "UpCount": 4,
+      "DownCount": 4,
+      "Mentions": 6,
+      "TopStocks": [
+        "聯茂 (6213) (+9.93%)",
+        "光聖 (6442) (+5.08%)",
+        "訊芯-KY (6451) (+3.51%)"
+      ]
+    },
+    {
+      "Theme": "⚡ CoWoS先進封裝",
+      "AvgChange": "-1.73%",
+      "AvgChangeVal": -1.73,
+      "Alert": "🔥 資金社群熱議",
+      "UpCount": 2,
+      "DownCount": 5,
+      "Mentions": 41,
+      "TopStocks": [
+        "辛耘 (3583) (+2.71%)",
+        "台積電 (2330) (+1.00%)",
+        "中砂 (1560) (-0.83%)"
+      ]
+    },
+    {
+      "Theme": "🚢 貨櫃航運",
+      "AvgChange": "-2.62%",
+      "AvgChangeVal": -2.62,
       "Alert": "💥 族群重挫跳水",
       "UpCount": 0,
-      "DownCount": 4,
-      "Mentions": 0,
+      "DownCount": 3,
+      "Mentions": 2,
       "TopStocks": [
-        "聯茂 (6213) (-0.47%)",
-        "聯鈞 (3450) (-4.01%)",
-        "光聖 (6442) (-5.06%)"
+        "長榮 (2603) (-1.42%)",
+        "陽明 (2609) (-1.42%)",
+        "萬海 (2615) (-5.01%)"
       ]
     }
   ],
@@ -288,322 +299,323 @@
       {
         "Stock": "南亞 (1303)",
         "Code": "1303",
-        "Price": "186.50",
-        "Change": "-15.00",
-        "ChangePercent": "-7.44%",
+        "Price": "196.00",
+        "Change": "+9.50",
+        "ChangePercent": "+5.09%",
         "ForeignNet": 10350,
-        "TrustNet": -7753,
-        "TotalNet": 4627,
-        "MarginDiff": -877,
+        "TrustNet": -7825,
+        "TotalNet": 4555,
+        "MarginDiff": -2136,
         "Mentions": 5,
         "Score": 20,
         "ChipSignal": "💎 融資退場 ✕ 法人吸籌 (洗盤完畢)",
         "Tag": "資減+法人買",
-        "_sort": 7258
+        "_sort": 10963
       },
       {
-        "Stock": "資通 (2471)",
-        "Code": "2471",
-        "Price": "91.90",
-        "Change": "+8.30",
-        "ChangePercent": "+9.93%",
-        "ForeignNet": 1400,
-        "TrustNet": 0,
-        "TotalNet": 1388,
-        "MarginDiff": -547,
-        "Mentions": 2,
-        "Score": 10,
+        "Stock": "華邦電 (2344)",
+        "Code": "2344",
+        "Price": "102.50",
+        "Change": "+9.00",
+        "ChangePercent": "+9.63%",
+        "ForeignNet": 148,
+        "TrustNet": -2,
+        "TotalNet": 4578,
+        "MarginDiff": -762,
+        "Mentions": 4,
+        "Score": 24,
         "ChipSignal": "💎 融資退場 ✕ 法人吸籌 (洗盤完畢)",
         "Tag": "資減+法人買",
-        "_sort": 3029
+        "_sort": 6864
       },
       {
         "Stock": "南電 (8046)",
         "Code": "8046",
-        "Price": "483.50",
-        "Change": "-32.50",
-        "ChangePercent": "-6.30%",
+        "Price": "503.00",
+        "Change": "+19.50",
+        "ChangePercent": "+4.03%",
         "ForeignNet": 4382,
-        "TrustNet": -2594,
-        "TotalNet": 1751,
-        "MarginDiff": -235,
+        "TrustNet": -2585,
+        "TotalNet": 1760,
+        "MarginDiff": -455,
+        "Mentions": 3,
+        "Score": 13,
+        "ChipSignal": "💎 融資退場 ✕ 法人吸籌 (洗盤完畢)",
+        "Tag": "資減+法人買",
+        "_sort": 3125
+      },
+      {
+        "Stock": "聯茂 (6213)",
+        "Code": "6213",
+        "Price": "470.50",
+        "Change": "+42.50",
+        "ChangePercent": "+9.93%",
+        "ForeignNet": 986,
+        "TrustNet": -147,
+        "TotalNet": 856,
+        "MarginDiff": -591,
         "Mentions": 1,
         "Score": 5,
         "ChipSignal": "💎 融資退場 ✕ 法人吸籌 (洗盤完畢)",
         "Tag": "資減+法人買",
-        "_sort": 2456
+        "_sort": 2629
       },
       {
-        "Stock": "中華資安 (7765)",
-        "Code": "7765",
-        "Price": "464.00",
-        "Change": "+6.50",
-        "ChangePercent": "+1.42%",
-        "ForeignNet": 416,
-        "TrustNet": 0,
-        "TotalNet": 320,
-        "MarginDiff": -235,
-        "Mentions": 2,
-        "Score": 8,
-        "ChipSignal": "💎 融資退場 ✕ 法人吸籌 (洗盤完畢)",
-        "Tag": "資減+法人買",
-        "_sort": 1025
-      },
-      {
-        "Stock": "華新科 (2492)",
-        "Code": "2492",
-        "Price": "212.50",
-        "Change": "+5.00",
-        "ChangePercent": "+2.41%",
-        "ForeignNet": 199,
-        "TrustNet": 1,
-        "TotalNet": 490,
-        "MarginDiff": -162,
+        "Stock": "南亞科 (2408)",
+        "Code": "2408",
+        "Price": "300.00",
+        "Change": "+21.50",
+        "ChangePercent": "+7.72%",
+        "ForeignNet": 1173,
+        "TrustNet": -255,
+        "TotalNet": 1713,
+        "MarginDiff": -146,
         "Mentions": 1,
-        "Score": 7,
+        "Score": 5,
         "ChipSignal": "💎 融資退場 ✕ 法人吸籌 (洗盤完畢)",
         "Tag": "資減+法人買",
-        "_sort": 976
+        "_sort": 2151
       }
     ],
     "RetailTrap": [
       {
-        "Stock": "台玻 (1802)",
-        "Code": "1802",
-        "Price": "54.10",
-        "Change": "-3.70",
-        "ChangePercent": "-6.40%",
-        "ForeignNet": -19157,
-        "TrustNet": -42,
-        "TotalNet": -18971,
-        "MarginDiff": 7387,
+        "Stock": "台積電 (2330)",
+        "Code": "2330",
+        "Price": "2,020.00",
+        "Change": "+20.00",
+        "ChangePercent": "+1.00%",
+        "ForeignNet": -9502,
+        "TrustNet": -1111,
+        "TotalNet": -8859,
+        "MarginDiff": 940,
+        "Mentions": 39,
+        "Score": 181,
+        "ChipSignal": "💣 外資大倒貨 ✕ 散戶融資接刀 (套牢警戒)",
+        "Tag": "外資倒貨+融資接刀",
+        "_sort": 11679
+      },
+      {
+        "Stock": "富喬 (1815)",
+        "Code": "1815",
+        "Price": "98.50",
+        "Change": "-0.60",
+        "ChangePercent": "-0.61%",
+        "ForeignNet": -2365,
+        "TrustNet": 0,
+        "TotalNet": -2450,
+        "MarginDiff": 2069,
         "Mentions": 1,
         "Score": 5,
         "ChipSignal": "💣 外資大倒貨 ✕ 散戶融資接刀 (套牢警戒)",
         "Tag": "外資倒貨+融資接刀",
-        "_sort": 41132
+        "_sort": 8657
       },
       {
-        "Stock": "聯電 (2303)",
-        "Code": "2303",
-        "Price": "79.70",
-        "Change": "-2.80",
-        "ChangePercent": "-3.39%",
-        "ForeignNet": -4243,
-        "TrustNet": -3538,
-        "TotalNet": -8525,
-        "MarginDiff": 682,
-        "Mentions": 1,
-        "Score": 1,
+        "Stock": "彰銀 (2801)",
+        "Code": "2801",
+        "Price": "23.75",
+        "Change": "-0.10",
+        "ChangePercent": "-0.42%",
+        "ForeignNet": -5244,
+        "TrustNet": -678,
+        "TotalNet": -5758,
+        "MarginDiff": 159,
+        "Mentions": 4,
+        "Score": 19,
         "ChipSignal": "💣 外資大倒貨 ✕ 散戶融資接刀 (套牢警戒)",
         "Tag": "外資倒貨+融資接刀",
-        "_sort": 10571
+        "_sort": 6235
       },
       {
-        "Stock": "華新 (1605)",
-        "Code": "1605",
-        "Price": "26.90",
-        "Change": "-0.65",
-        "ChangePercent": "-2.36%",
-        "ForeignNet": -4027,
-        "TrustNet": -190,
-        "TotalNet": -3847,
-        "MarginDiff": 505,
-        "Mentions": 1,
-        "Score": 7,
-        "ChipSignal": "💣 外資大倒貨 ✕ 散戶融資接刀 (套牢警戒)",
-        "Tag": "外資倒貨+融資接刀",
-        "_sort": 5362
-      },
-      {
-        "Stock": "緯創 (3231)",
-        "Code": "3231",
-        "Price": "141.00",
-        "Change": "-5.50",
-        "ChangePercent": "-3.75%",
-        "ForeignNet": 6533,
-        "TrustNet": -7794,
-        "TotalNet": -1314,
-        "MarginDiff": 233,
-        "Mentions": 1,
-        "Score": 8,
+        "Stock": "中信金 (2891)",
+        "Code": "2891",
+        "Price": "54.60",
+        "Change": "-0.70",
+        "ChangePercent": "-1.27%",
+        "ForeignNet": 3892,
+        "TrustNet": -13776,
+        "TotalNet": -5330,
+        "MarginDiff": 135,
+        "Mentions": 6,
+        "Score": 22,
         "ChipSignal": "💣 外資大倒貨 ✕ 散戶融資接刀 (套牢警戒)",
         "Tag": "法人出貨+散戶擴資",
-        "_sort": 2013
+        "_sort": 5735
       },
       {
-        "Stock": "佳能 (2374)",
-        "Code": "2374",
-        "Price": "54.70",
-        "Change": "+4.95",
-        "ChangePercent": "+9.95%",
-        "ForeignNet": -933,
-        "TrustNet": 0,
-        "TotalNet": -823,
-        "MarginDiff": 226,
-        "Mentions": 3,
-        "Score": 12,
-        "ChipSignal": "💣 外資大倒貨 ✕ 散戶融資接刀 (套牢警戒)",
-        "Tag": "外資倒貨+融資接刀",
-        "_sort": 1501
+        "Stock": "台塑 (1301)",
+        "Code": "1301",
+        "Price": "54.20",
+        "Change": "+0.10",
+        "ChangePercent": "+0.18%",
+        "ForeignNet": 3047,
+        "TrustNet": -8115,
+        "TotalNet": -5222,
+        "MarginDiff": 51,
+        "Mentions": 2,
+        "Score": 10,
+        "ChipSignal": "📉 法人主力偏空調節",
+        "Tag": "法人出貨+散戶擴資",
+        "_sort": 5375
       }
     ],
     "DarkHorse": [
       {
         "Stock": "中華電 (2412)",
         "Code": "2412",
-        "Price": "172.50",
-        "Change": "+3.50",
-        "ChangePercent": "+2.07%",
+        "Price": "173.50",
+        "Change": "+1.00",
+        "ChangePercent": "+0.58%",
         "ForeignNet": 6486,
         "TrustNet": 1168,
         "TotalNet": 8034,
-        "MarginDiff": 111,
-        "Mentions": 6,
-        "Score": 28,
-        "ChipSignal": "🟢 法人逆勢買 ✕ 散戶看空 (潛在軋空強多)",
-        "Tag": "聲量 6 則 · 法人+8034張",
-        "_sort": 48
-      },
-      {
-        "Stock": "南亞 (1303)",
-        "Code": "1303",
-        "Price": "186.50",
-        "Change": "-15.00",
-        "ChangePercent": "-7.44%",
-        "ForeignNet": 10350,
-        "TrustNet": -7753,
-        "TotalNet": 4627,
-        "MarginDiff": -877,
-        "Mentions": 5,
-        "Score": 20,
-        "ChipSignal": "💎 融資退場 ✕ 法人吸籌 (洗盤完畢)",
-        "Tag": "聲量 5 則 · 法人+4627張",
-        "_sort": 40
-      },
-      {
-        "Stock": "富邦金 (2881)",
-        "Code": "2881",
-        "Price": "117.50",
-        "Change": "-3.00",
-        "ChangePercent": "-2.49%",
-        "ForeignNet": -981,
-        "TrustNet": -155,
-        "TotalNet": 474,
-        "MarginDiff": 33,
-        "Mentions": 2,
-        "Score": 10,
-        "ChipSignal": "❄️ 土洋法人雙向提款",
-        "Tag": "聲量 2 則 · 法人+474張",
-        "_sort": 30
-      },
-      {
-        "Stock": "資通 (2471)",
-        "Code": "2471",
-        "Price": "91.90",
-        "Change": "+8.30",
-        "ChangePercent": "+9.93%",
-        "ForeignNet": 1400,
-        "TrustNet": 0,
-        "TotalNet": 1388,
-        "MarginDiff": -547,
-        "Mentions": 2,
-        "Score": 10,
-        "ChipSignal": "💎 融資退場 ✕ 法人吸籌 (洗盤完畢)",
-        "Tag": "聲量 2 則 · 法人+1388張",
-        "_sort": 30
+        "MarginDiff": 219,
+        "Mentions": 16,
+        "Score": 86,
+        "ChipSignal": "🔥 土洋法人同步重押",
+        "Tag": "聲量 16 則 · 法人+8034張",
+        "_sort": 106
       },
       {
         "Stock": "華電 (1603)",
         "Code": "1603",
-        "Price": "29.90",
-        "Change": "-0.75",
-        "ChangePercent": "-2.45%",
+        "Price": "30.15",
+        "Change": "+0.25",
+        "ChangePercent": "+0.84%",
         "ForeignNet": -17,
         "TrustNet": 0,
         "TotalNet": 3,
-        "MarginDiff": -2,
-        "Mentions": 6,
-        "Score": 28,
+        "MarginDiff": 22,
+        "Mentions": 16,
+        "Score": 86,
+        "ChipSignal": "🎭 鄉民反串迷因狂熱",
+        "Tag": "聲量 16 則 · 法人+3張",
+        "_sort": 86
+      },
+      {
+        "Stock": "中華資安 (7765)",
+        "Code": "7765",
+        "Price": "461.00",
+        "Change": "-3.00",
+        "ChangePercent": "-0.65%",
+        "ForeignNet": 416,
+        "TrustNet": 0,
+        "TotalNet": 320,
+        "MarginDiff": 358,
+        "Mentions": 8,
+        "Score": 38,
         "ChipSignal": "⚖️ 散戶與法人動向平衡",
-        "Tag": "聲量 6 則 · 法人+3張",
-        "_sort": 28
+        "Tag": "聲量 8 則 · 法人+320張",
+        "_sort": 58
+      },
+      {
+        "Stock": "中華 (2204)",
+        "Code": "2204",
+        "Price": "46.30",
+        "Change": "-0.65",
+        "ChangePercent": "-1.38%",
+        "ForeignNet": 0,
+        "TrustNet": 0,
+        "TotalNet": 18,
+        "MarginDiff": 3,
+        "Mentions": 11,
+        "Score": 53,
+        "ChipSignal": "⚖️ 散戶與法人動向平衡",
+        "Tag": "聲量 11 則 · 法人+18張",
+        "_sort": 53
+      },
+      {
+        "Stock": "技嘉 (2376)",
+        "Code": "2376",
+        "Price": "221.50",
+        "Change": "+17.50",
+        "ChangePercent": "+8.58%",
+        "ForeignNet": 616,
+        "TrustNet": 23,
+        "TotalNet": 741,
+        "MarginDiff": 52,
+        "Mentions": 5,
+        "Score": 25,
+        "ChipSignal": "🟢 法人逆勢買 ✕ 散戶看空 (潛在軋空強多)",
+        "Tag": "聲量 5 則 · 法人+741張",
+        "_sort": 45
       }
     ]
   },
   "InstitutionalSentiment": {
     "ForeignBullish": 0,
-    "ForeignBearish": 0,
+    "ForeignBearish": 2,
     "TrustBullish": 0,
-    "TrustBearish": 4
+    "TrustBearish": 1
   },
   "TimelineSentiment": {
     "早盤開盤": {
-      "Pos": 3,
-      "Neg": 4
+      "Pos": 0,
+      "Neg": 5
     },
     "盤中震盪": {
-      "Pos": 0,
-      "Neg": 0
+      "Pos": 1,
+      "Neg": 6
     },
     "尾盤收盤": {
-      "Pos": 2,
-      "Neg": 8
+      "Pos": 17,
+      "Neg": 18
     },
     "盤後夜間": {
-      "Pos": 15,
-      "Neg": 14
+      "Pos": 4,
+      "Neg": 4
     }
   },
   "SectorRotation": [
     {
       "Sector": "半導體業",
-      "Mentions": 94,
-      "AvgScore": 65.0,
+      "Mentions": 61,
+      "AvgScore": 32.8,
       "TopStocks": [
         "台積電",
-        "聯發科",
-        "聯詠"
+        "鴻勁",
+        "華邦電"
       ]
     },
     {
       "Sector": "通信網路業",
-      "Mentions": 8,
-      "AvgScore": 12.7,
+      "Mentions": 22,
+      "AvgScore": 18.3,
       "TopStocks": [
         "中華電",
-        "宏達電",
-        "兆赫"
+        "全新",
+        "啟碁"
       ]
     },
     {
-      "Sector": "塑膠工業",
-      "Mentions": 8,
-      "AvgScore": 21.0,
+      "Sector": "金融保險",
+      "Mentions": 18,
+      "AvgScore": 9.1,
       "TopStocks": [
-        "國喬",
-        "南亞"
+        "中信金",
+        "彰銀",
+        "凱基金"
       ]
     },
     {
       "Sector": "電器電纜",
-      "Mentions": 7,
-      "AvgScore": 17.5,
+      "Mentions": 16,
+      "AvgScore": 86.0,
       "TopStocks": [
-        "華電",
-        "華新"
+        "華電"
       ]
     },
     {
-      "Sector": "貿易百貨",
-      "Mentions": 7,
-      "AvgScore": 17.5,
+      "Sector": "電腦及週邊設備業",
+      "Mentions": 16,
+      "AvgScore": 10.5,
       "TopStocks": [
-        "三商",
-        "農林"
+        "技嘉",
+        "永擎",
+        "緯穎"
       ]
     }
   ],
-  "MarketSummary": "⚖️ 市場情緒目前【中立震盪】(42分)，多空雙方力道均衡。 資金與討論度高度集中在【半導體業】，其中以 台積電、聯發科、聯詠 最受矚目。",
-  "AISummary": "我是資深台灣股市量化與社群心理分析專家。針對今日大盤重挫 2.50%（加權指數收在 36,102.06 點）與相關籌碼數據，以下為精簡專業的 3 點深度解讀：\n\n1. **大盤殺盤力道集中與散戶「驚而不慌」的心理反差**\n   今日三大法人大舉提款 298.43 億元，融資單日大減 41.70 億元，顯示市場進行了一波健康的槓桿清洗。然而，絕望/停損指標僅停留在 23 分的偏低水位，結合台積電雖遭土洋雙向提款、散戶瘋狂提及 81 次卻多出現在「99」與「買」的低接反串標籤中，顯示歷經前波大多頭洗禮後，散戶面對單日大跌已具備高度心理免疫力，未見全面性恐慌停損，多數人仍抱持「逢低撿鑽石」的定存股心態。\n\n2. **權值股遭遇法人提款，防禦型標的與傳產現割裂走勢**\n   護國神山台積電（2330）收在 2,000 元整數關卡，遭外資與投信聯手倒貨，短線技術面承壓；相對地，中華電（2412）逆勢大漲 2.07%，外資與投信同步大買且融資增加，伴隨散戶貼上「泡沫」標籤，形成典型的「法人逆勢買 ✕ 散戶看空」之潛在軋空強多結構。另一方面，南亞（1303）重挫 7.44%，但伴隨融資大減 877 張與外資逆勢吸籌逾萬張，呈現典型的籌碼換手與洗盤完畢特徵。\n\n3. **短線量化操作策略：防範「多頭回檔」與鎖定「籌碼乾淨標的」**\n   綜合籌碼與社群情緒，目前大盤屬於法人調節、融資主動退場的技術性修正。操作上不宜過度追空（散戶情緒指標未進入極度絕望區），應避免在權值股（如台積電）弱勢整理時盲目接刀。反之，可關注如中華電的防禦性軋空機會，或是如南亞這種「融資大減、法人低接」籌碼洗清完畢的轉機標的，靜待大盤止跌訊號。"
+  "MarketSummary": "⚖️ 市場情緒目前【中立震盪】(36分)，多空雙方力道均衡。 資金與討論度高度集中在【半導體業】，其中以 台積電、鴻勁、華邦電 最受矚目。",
+  "AISummary": "我是資深台股量化與社群心理分析專家。針對今日大盤攻上 36,866.52 點（大漲 2.12%）、三大法人賣超 283.14 億但融資大減 16.08 億的詭譎盤勢，結合 PTT 股版與 TG 社群數據，以下為您精簡專業的 3 點深度解讀：\n\n1. **大盤創高伴隨法人倒貨，散戶「絕望指標極低」顯現居高思危**\n   大盤雖強漲逾 2%，但三大法人卻逆勢大賣逾 283 億，融資同步大減 16.08 億，且絕望/停損指標僅 20 分，顯示市場並未恐慌，反而充滿居高思危的獲利了結氣氛。以護國神山台積電（2330）為例，外資大舉倒貨 9,502 張，但散戶融資逆勢增加 940 張（標籤：「99」、「賣」），呈現典型的「外資出貨、散戶接刀」套牢警戒訊號。\n\n2. **迷因反串與土洋齊心並存，防禦與權值股受青睞**\n   社群情緒呈現兩極：一方面如華電（1603）出現大量「老蘇」、「多蛙」等鄉民反串迷因狂熱，屬於典型的群體娛樂炒作；另一方面，中華電（2412）則獲得外資（+6,486張）與投信（+1,168張）同步重押，顯示在大盤高檔之際，資金正向防禦型權值股靠攏，土洋法人共識度高。\n\n3. **群聯潛在軋空與高價飆股分化，留意追高風險**\n   個股結構出現明顯的強弱分化。群聯（8299）盤整持平，但外資與投信逆勢買進、散戶偏向看空（標籤：「空」、「99」），構成「法人買、散戶空」的潛在軋空強多契機；然而，如鴻勁（7769）亮燈漲停（+9.86%）、技嘉（2376）大漲 8.58% 等高價或AI概念股，在法人買賣超交錯之際，散戶追高需嚴防短線情緒過熱後的震盪回檔。"
 }
