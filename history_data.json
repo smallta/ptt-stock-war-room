@@ -1,186 +1,4 @@
 {
-  "2026-12-11": {
-    "台積電 (2330)": {
-      "Score": 496,
-      "Mentions": 136
-    },
-    "聯發科 (2454)": {
-      "Score": 118,
-      "Mentions": 32
-    },
-    "中華 (2204)": {
-      "Score": 90,
-      "Mentions": 27
-    },
-    "中華資安 (7765)": {
-      "Score": 76,
-      "Mentions": 25
-    },
-    "華電 (1603)": {
-      "Score": 36,
-      "Mentions": 6
-    },
-    "中華電 (2412)": {
-      "Score": 36,
-      "Mentions": 6
-    },
-    "金像電 (2368)": {
-      "Score": 26,
-      "Mentions": 5
-    },
-    "東哥遊艇 (8478)": {
-      "Score": 25,
-      "Mentions": 8
-    },
-    "緯創 (3231)": {
-      "Score": 25,
-      "Mentions": 6
-    },
-    "德宏 (5475)": {
-      "Score": 23,
-      "Mentions": 5
-    },
-    "台玻 (1802)": {
-      "Score": 22,
-      "Mentions": 6
-    },
-    "資拓宏宇 (6614)": {
-      "Score": 21,
-      "Mentions": 4
-    },
-    "玉山金 (2884)": {
-      "Score": 17,
-      "Mentions": 4
-    },
-    "關貿 (6183)": {
-      "Score": 15,
-      "Mentions": 3
-    },
-    "欣興 (3037)": {
-      "Score": 15,
-      "Mentions": 3
-    },
-    "聯茂 (6213)": {
-      "Score": 13,
-      "Mentions": 3
-    },
-    "華碩 (2357)": {
-      "Score": 13,
-      "Mentions": 3
-    },
-    "大甲 (2221)": {
-      "Score": 13,
-      "Mentions": 2
-    },
-    "世紀鋼 (9958)": {
-      "Score": 12,
-      "Mentions": 3
-    },
-    "大成 (1210)": {
-      "Score": 12,
-      "Mentions": 2
-    },
-    "全台 (3038)": {
-      "Score": 11,
-      "Mentions": 3
-    },
-    "富邦金 (2881)": {
-      "Score": 11,
-      "Mentions": 4
-    },
-    "南亞 (1303)": {
-      "Score": 11,
-      "Mentions": 5
-    },
-    "宏達電 (2498)": {
-      "Score": 10,
-      "Mentions": 2
-    },
-    "長虹 (5534)": {
-      "Score": 10,
-      "Mentions": 2
-    },
-    "大立光 (3008)": {
-      "Score": 10,
-      "Mentions": 2
-    },
-    "南仁湖 (5905)": {
-      "Score": 10,
-      "Mentions": 2
-    },
-    "所羅門 (2359)": {
-      "Score": 10,
-      "Mentions": 4
-    },
-    "神準 (3558)": {
-      "Score": 10,
-      "Mentions": 1
-    },
-    "浩鼎 (4174)": {
-      "Score": 9,
-      "Mentions": 2
-    },
-    "世豐 (2065)": {
-      "Score": 9,
-      "Mentions": 5
-    },
-    "台燿 (6274)": {
-      "Score": 9,
-      "Mentions": 3
-    },
-    "統一 (1216)": {
-      "Score": 9,
-      "Mentions": 5
-    },
-    "藥華藥 (6446)": {
-      "Score": 8,
-      "Mentions": 3
-    },
-    "聚亨 (2022)": {
-      "Score": 8,
-      "Mentions": 2
-    },
-    "博大 (8109)": {
-      "Score": 7,
-      "Mentions": 1
-    },
-    "高力 (8996)": {
-      "Score": 7,
-      "Mentions": 2
-    },
-    "龍巖 (5530)": {
-      "Score": 7,
-      "Mentions": 1
-    },
-    "台耀 (4746)": {
-      "Score": 7,
-      "Mentions": 1
-    },
-    "台汽電 (8926)": {
-      "Score": 7,
-      "Mentions": 1
-    },
-    "宇隆 (2233)": {
-      "Score": 5,
-      "Mentions": 1
-    },
-    "冠軍 (1806)": {
-      "Score": 5,
-      "Mentions": 1
-    },
-    "訊達 (6140)": {
-      "Score": 5,
-      "Mentions": 1
-    },
-    "穩懋 (3105)": {
-      "Score": 4,
-      "Mentions": 2
-    },
-    "冠西電 (2466)": {
-      "Score": 3,
-      "Mentions": 1
-    }
-  },
   "2026-12-15": {
     "台積電 (2330)": {
       "Score": 342,
@@ -1177,6 +995,168 @@
       "Mentions": 1
     },
     "禾伸堂 (3026)": {
+      "Score": 5,
+      "Mentions": 1
+    }
+  },
+  "2026-12-23": {
+    "台積電 (2330)": {
+      "Score": 202,
+      "Mentions": 61
+    },
+    "中華資安 (7765)": {
+      "Score": 109,
+      "Mentions": 31
+    },
+    "中華 (2204)": {
+      "Score": 109,
+      "Mentions": 32
+    },
+    "中磊 (5388)": {
+      "Score": 55,
+      "Mentions": 16
+    },
+    "盟立 (2464)": {
+      "Score": 35,
+      "Mentions": 7
+    },
+    "啟碁 (6285)": {
+      "Score": 33,
+      "Mentions": 9
+    },
+    "穩懋 (3105)": {
+      "Score": 28,
+      "Mentions": 7
+    },
+    "大立光 (3008)": {
+      "Score": 25,
+      "Mentions": 5
+    },
+    "立端 (6245)": {
+      "Score": 24,
+      "Mentions": 7
+    },
+    "景碩 (3189)": {
+      "Score": 20,
+      "Mentions": 7
+    },
+    "智邦 (2345)": {
+      "Score": 20,
+      "Mentions": 4
+    },
+    "藥華藥 (6446)": {
+      "Score": 17,
+      "Mentions": 3
+    },
+    "欣興 (3037)": {
+      "Score": 16,
+      "Mentions": 4
+    },
+    "所羅門 (2359)": {
+      "Score": 15,
+      "Mentions": 5
+    },
+    "全新 (2455)": {
+      "Score": 15,
+      "Mentions": 3
+    },
+    "兆赫 (2485)": {
+      "Score": 14,
+      "Mentions": 5
+    },
+    "鴻海 (2317)": {
+      "Score": 12,
+      "Mentions": 2
+    },
+    "華星光 (4979)": {
+      "Score": 12,
+      "Mentions": 2
+    },
+    "上銀 (2049)": {
+      "Score": 12,
+      "Mentions": 3
+    },
+    "昇達科 (3491)": {
+      "Score": 12,
+      "Mentions": 2
+    },
+    "旺宏 (2337)": {
+      "Score": 11,
+      "Mentions": 3
+    },
+    "智易 (3596)": {
+      "Score": 11,
+      "Mentions": 6
+    },
+    "大成鋼 (2027)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "聯發科 (2454)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "東捷 (8064)": {
+      "Score": 10,
+      "Mentions": 3
+    },
+    "東捷資訊 (6697)": {
+      "Score": 10,
+      "Mentions": 3
+    },
+    "立積 (4968)": {
+      "Score": 9,
+      "Mentions": 3
+    },
+    "聯亞 (3081)": {
+      "Score": 8,
+      "Mentions": 1
+    },
+    "廣達 (2382)": {
+      "Score": 7,
+      "Mentions": 1
+    },
+    "鑽石投資 (6901)": {
+      "Score": 7,
+      "Mentions": 1
+    },
+    "日友 (8341)": {
+      "Score": 7,
+      "Mentions": 2
+    },
+    "光明 (4420)": {
+      "Score": 7,
+      "Mentions": 2
+    },
+    "晶豪科 (3006)": {
+      "Score": 6,
+      "Mentions": 2
+    },
+    "中信金 (2891)": {
+      "Score": 6,
+      "Mentions": 2
+    },
+    "藍新資訊 (6938)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "禾伸堂 (3026)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "晶華 (2707)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "奇鋐 (3017)": {
+      "Score": 5,
+      "Mentions": 2
+    },
+    "聯電 (2303)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "中裕 (4147)": {
       "Score": 5,
       "Mentions": 1
     }
