@@ -1,194 +1,4 @@
 {
-  "2026-12-16": {
-    "台積電 (2330)": {
-      "Score": 324,
-      "Mentions": 74
-    },
-    "華電 (1603)": {
-      "Score": 86,
-      "Mentions": 16
-    },
-    "中華電 (2412)": {
-      "Score": 86,
-      "Mentions": 16
-    },
-    "群聯 (8299)": {
-      "Score": 58,
-      "Mentions": 12
-    },
-    "中華 (2204)": {
-      "Score": 53,
-      "Mentions": 11
-    },
-    "鴻勁 (7769)": {
-      "Score": 42,
-      "Mentions": 8
-    },
-    "中華資安 (7765)": {
-      "Score": 38,
-      "Mentions": 8
-    },
-    "技嘉 (2376)": {
-      "Score": 25,
-      "Mentions": 5
-    },
-    "華邦電 (2344)": {
-      "Score": 24,
-      "Mentions": 4
-    },
-    "中美晶 (5483)": {
-      "Score": 22,
-      "Mentions": 5
-    },
-    "中信金 (2891)": {
-      "Score": 22,
-      "Mentions": 6
-    },
-    "神準 (3558)": {
-      "Score": 20,
-      "Mentions": 4
-    },
-    "川寶 (1595)": {
-      "Score": 20,
-      "Mentions": 4
-    },
-    "南亞 (1303)": {
-      "Score": 20,
-      "Mentions": 5
-    },
-    "彰銀 (2801)": {
-      "Score": 19,
-      "Mentions": 4
-    },
-    "遠百 (2903)": {
-      "Score": 18,
-      "Mentions": 4
-    },
-    "金像電 (2368)": {
-      "Score": 18,
-      "Mentions": 5
-    },
-    "大成 (1210)": {
-      "Score": 15,
-      "Mentions": 3
-    },
-    "創意 (3443)": {
-      "Score": 12,
-      "Mentions": 3
-    },
-    "雷虎 (8033)": {
-      "Score": 15,
-      "Mentions": 3
-    },
-    "東捷 (8064)": {
-      "Score": 15,
-      "Mentions": 3
-    },
-    "聚陽 (1477)": {
-      "Score": 14,
-      "Mentions": 4
-    },
-    "和大 (1536)": {
-      "Score": 14,
-      "Mentions": 2
-    },
-    "南電 (8046)": {
-      "Score": 13,
-      "Mentions": 3
-    },
-    "安碁 (6174)": {
-      "Score": 12,
-      "Mentions": 3
-    },
-    "上詮 (3363)": {
-      "Score": 12,
-      "Mentions": 3
-    },
-    "牧德 (3563)": {
-      "Score": 11,
-      "Mentions": 3
-    },
-    "安碁資訊 (6690)": {
-      "Score": 10,
-      "Mentions": 2
-    },
-    "合一 (4743)": {
-      "Score": 10,
-      "Mentions": 2
-    },
-    "儒鴻 (1476)": {
-      "Score": 10,
-      "Mentions": 2
-    },
-    "系微 (6231)": {
-      "Score": 10,
-      "Mentions": 2
-    },
-    "永擎 (7711)": {
-      "Score": 10,
-      "Mentions": 2
-    },
-    "金居 (8358)": {
-      "Score": 10,
-      "Mentions": 2
-    },
-    "納維康 (8472)": {
-      "Score": 10,
-      "Mentions": 2
-    },
-    "華星光 (4979)": {
-      "Score": 10,
-      "Mentions": 2
-    },
-    "京鼎 (3413)": {
-      "Score": 10,
-      "Mentions": 2
-    },
-    "聯發科 (2454)": {
-      "Score": 10,
-      "Mentions": 2
-    },
-    "普鴻 (6590)": {
-      "Score": 10,
-      "Mentions": 2
-    },
-    "緯穎 (6669)": {
-      "Score": 10,
-      "Mentions": 2
-    },
-    "長榮 (2603)": {
-      "Score": 10,
-      "Mentions": 2
-    },
-    "光明 (4420)": {
-      "Score": 16,
-      "Mentions": 2
-    },
-    "緯創 (3231)": {
-      "Score": 8,
-      "Mentions": 4
-    },
-    "環球晶 (6488)": {
-      "Score": 7,
-      "Mentions": 1
-    },
-    "信大 (1109)": {
-      "Score": 7,
-      "Mentions": 1
-    },
-    "千附 (8383)": {
-      "Score": 7,
-      "Mentions": 2
-    },
-    "新日興 (3376)": {
-      "Score": 7,
-      "Mentions": 1
-    },
-    "碩禾 (3691)": {
-      "Score": 5,
-      "Mentions": 1
-    }
-  },
   "2026-12-17": {
     "台積電 (2330)": {
       "Score": 171,
@@ -1158,6 +968,168 @@
     },
     "中鋼 (2002)": {
       "Score": 7,
+      "Mentions": 1
+    }
+  },
+  "2026-12-25": {
+    "台積電 (2330)": {
+      "Score": 107,
+      "Mentions": 23
+    },
+    "川寶 (1595)": {
+      "Score": 20,
+      "Mentions": 4
+    },
+    "鴻海 (2317)": {
+      "Score": 15,
+      "Mentions": 3
+    },
+    "欣興 (3037)": {
+      "Score": 15,
+      "Mentions": 3
+    },
+    "台耀 (4746)": {
+      "Score": 15,
+      "Mentions": 3
+    },
+    "上詮 (3363)": {
+      "Score": 13,
+      "Mentions": 2
+    },
+    "南電 (8046)": {
+      "Score": 13,
+      "Mentions": 3
+    },
+    "富喬 (1815)": {
+      "Score": 12,
+      "Mentions": 2
+    },
+    "金居 (8358)": {
+      "Score": 12,
+      "Mentions": 3
+    },
+    "聯發科 (2454)": {
+      "Score": 12,
+      "Mentions": 3
+    },
+    "旺宏 (2337)": {
+      "Score": 11,
+      "Mentions": 8
+    },
+    "華邦電 (2344)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "中華電 (2412)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "華電 (1603)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "全台 (3038)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "群創 (3481)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "宏達電 (2498)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "精材 (3374)": {
+      "Score": 8,
+      "Mentions": 2
+    },
+    "台達電 (2308)": {
+      "Score": 8,
+      "Mentions": 2
+    },
+    "台光電 (2383)": {
+      "Score": 8,
+      "Mentions": 2
+    },
+    "台塑化 (6505)": {
+      "Score": 7,
+      "Mentions": 1
+    },
+    "台塑 (1301)": {
+      "Score": 7,
+      "Mentions": 1
+    },
+    "力積電 (6770)": {
+      "Score": 7,
+      "Mentions": 4
+    },
+    "聯一光 (3441)": {
+      "Score": 7,
+      "Mentions": 2
+    },
+    "倉和 (6538)": {
+      "Score": 7,
+      "Mentions": 2
+    },
+    "聯電 (2303)": {
+      "Score": 7,
+      "Mentions": 1
+    },
+    "聯茂 (6213)": {
+      "Score": 7,
+      "Mentions": 2
+    },
+    "中信金 (2891)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "中鋼 (2002)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "大立光 (3008)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "信大 (1109)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "皇昌 (2543)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "環球晶 (6488)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "友達 (2409)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "燁興 (2007)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "大中 (6435)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "雙鍵 (4764)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "中華 (2204)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "中華資安 (7765)": {
+      "Score": 5,
+      "Mentions": 1
+    },
+    "天品 (6199)": {
+      "Score": 5,
       "Mentions": 1
     }
   }
