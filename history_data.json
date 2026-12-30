@@ -993,8 +993,8 @@
       "Mentions": 19
     },
     "南亞 (1303)": {
-      "Score": 65,
-      "Mentions": 14
+      "Score": 62,
+      "Mentions": 16
     },
     "上詮 (3363)": {
       "Score": 54,
@@ -1131,6 +1131,22 @@
     "精英 (2331)": {
       "Score": 10,
       "Mentions": 2
+    },
+    "鴻海 (2317)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "程曦資訊 (6898)": {
+      "Score": 10,
+      "Mentions": 1
+    },
+    "叡揚 (6752)": {
+      "Score": 10,
+      "Mentions": 1
+    },
+    "晉泰 (6221)": {
+      "Score": 10,
+      "Mentions": 1
     }
   }
 }
