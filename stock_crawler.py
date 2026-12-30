@@ -1429,18 +1429,30 @@ def generate_topic_digest(results, market_data):
         f"資料（共 {len(items)} 則評論，{stock_count} 檔個股）：\n{payload_json}\n"
     )
 
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
+    payload = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "temperature": 0.7,
+            "maxOutputTokens": 2048,
+            "thinkingConfig": {"thinkingBudget": 0},
+        },
+    }
+    # Gemini 503/429/5xx 用 3 次 exp backoff 救尖峰時段
+    RETRYABLE = {429, 500, 502, 503, 504}
+    BACKOFFS = [3, 8, 20]  # sec
+    resp = None
     try:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
-        payload = {
-            "contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {
-                "temperature": 0.7,
-                "maxOutputTokens": 2048,
-                "thinkingConfig": {"thinkingBudget": 0},
-            },
-        }
-        resp = requests.post(url, json=payload, timeout=30)
-        if resp.status_code != 200:
+        for attempt in range(len(BACKOFFS) + 1):
+            resp = requests.post(url, json=payload, timeout=30)
+            if resp.status_code == 200:
+                break
+            if resp.status_code in RETRYABLE and attempt < len(BACKOFFS):
+                wait_s = BACKOFFS[attempt]
+                print(f"⚠️ 主題 digest：Gemini HTTP {resp.status_code}，{wait_s}s 後重試 ({attempt+1}/{len(BACKOFFS)})")
+                time.sleep(wait_s)
+                continue
+            # non-retryable or 用完 retry
             print(f"⚠️ 主題 digest：Gemini HTTP {resp.status_code} - {resp.text[:200]}")
             return None
         raw_text = resp.json().get("candidates", [{}])[0].get("content", {}).get("parts", [{}])[0].get("text", "").strip()
