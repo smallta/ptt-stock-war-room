@@ -24,6 +24,11 @@ jobs:
       - name: 🔍 檢查今日是否已跑過 (避免 3 段 cron 重複跑)
         id: dup_check
         run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "手動觸發 (workflow_dispatch)，跳過 dup_check 強制執行"
+            echo "skip=false" >> $GITHUB_OUTPUT
+            exit 0
+          fi
           TODAY_TPE=$(TZ='Asia/Taipei' date +%Y-%m-%d)
           LAST_AUTO=$(git log -1 --format='%ai' --grep='Auto-update market data' || echo '')
           echo "今日 Taipei 日期: $TODAY_TPE"
