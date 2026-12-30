@@ -977,12 +977,12 @@
       "Mentions": 73
     },
     "中華 (2204)": {
-      "Score": 158,
-      "Mentions": 39
+      "Score": 170,
+      "Mentions": 41
     },
     "中華資安 (7765)": {
-      "Score": 156,
-      "Mentions": 39
+      "Score": 168,
+      "Mentions": 41
     },
     "聯發科 (2454)": {
       "Score": 86,
@@ -1001,8 +1001,8 @@
       "Mentions": 11
     },
     "瑞昱 (2379)": {
-      "Score": 50,
-      "Mentions": 12
+      "Score": 57,
+      "Mentions": 13
     },
     "技嘉 (2376)": {
       "Score": 36,
@@ -1029,7 +1029,7 @@
       "Mentions": 4
     },
     "南電 (8046)": {
-      "Score": 23,
+      "Score": 20,
       "Mentions": 5
     },
     "啟碁 (6285)": {
@@ -1081,12 +1081,12 @@
       "Mentions": 2
     },
     "兆赫 (2485)": {
-      "Score": 12,
-      "Mentions": 4
+      "Score": 15,
+      "Mentions": 5
     },
     "華通 (2313)": {
-      "Score": 12,
-      "Mentions": 3
+      "Score": 15,
+      "Mentions": 4
     },
     "達發 (6526)": {
       "Score": 12,
@@ -1147,6 +1147,82 @@
     "晉泰 (6221)": {
       "Score": 10,
       "Mentions": 1
+    },
+    "博大 (8109)": {
+      "Score": 20,
+      "Mentions": 4
+    },
+    "禾伸堂 (3026)": {
+      "Score": 17,
+      "Mentions": 4
+    },
+    "麗嬰房 (2911)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "光聖 (6442)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "科明 (7881)": {
+      "Score": 10,
+      "Mentions": 1
+    },
+    "聯電 (2303)": {
+      "Score": 10,
+      "Mentions": 2
+    },
+    "大中 (6435)": {
+      "Score": 8,
+      "Mentions": 2
+    },
+    "聯詠 (3034)": {
+      "Score": 8,
+      "Mentions": 2
+    },
+    "文曄 (3036)": {
+      "Score": 7,
+      "Mentions": 1
+    },
+    "環科 (2413)": {
+      "Score": 7,
+      "Mentions": 1
+    },
+    "南六 (6504)": {
+      "Score": 7,
+      "Mentions": 1
+    },
+    "大國鋼 (8415)": {
+      "Score": 7,
+      "Mentions": 1
+    },
+    "中鋼 (2002)": {
+      "Score": 7,
+      "Mentions": 1
+    },
+    "群聯 (8299)": {
+      "Score": 7,
+      "Mentions": 1
+    },
+    "聯陽 (3014)": {
+      "Score": 7,
+      "Mentions": 2
+    },
+    "華安 (6657)": {
+      "Score": 7,
+      "Mentions": 2
+    },
+    "安可 (3615)": {
+      "Score": 7,
+      "Mentions": 1
+    },
+    "大成 (1210)": {
+      "Score": 7,
+      "Mentions": 1
+    },
+    "大立光 (3008)": {
+      "Score": 6,
+      "Mentions": 2
     }
   }
 }
