@@ -1380,6 +1380,132 @@ def generate_tg_digest(results, market_data):
             
     return digest_text
 
+def generate_topic_digest(results, market_data):
+    """從 detail_data 聚類成討論主題；並存於現有 tg_digest_report，Gemini 自由命名主題。
+    失敗一律 return None 不中斷主 pipeline。"""
+    api_key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
+    if not api_key:
+        print("ℹ️ 主題 digest：GEMINI_API_KEY 未設定，跳過")
+        return None
+    if not results:
+        print("ℹ️ 主題 digest：無熱門標的資料，跳過")
+        return None
+
+    # 攤平 comments，剝掉 TG 轉發 prefix 讓 Gemini 專注本文
+    items = []
+    stock_count = 0
+    for r in results:
+        comments = r.get("Comments", [])
+        if not comments:
+            continue
+        stock_count += 1
+        stock_label = r.get("Stock", "?")
+        for c in comments[:15]:
+            text = (c.get("text") or "").strip()
+            text = re.sub(r"^📱\s*\[.*?\]\s*[^\s]+\s*→\s*\w+:\s*", "", text)
+            text = re.sub(r"^📱\s*\[.*?\]\s*[^\s]+\s*推\s*\w+:\s*", "", text)
+            if not text:
+                continue
+            items.append({"stock": stock_label, "time": c.get("time", ""), "text": text})
+    if len(items) < 20:
+        print(f"ℹ️ 主題 digest：comment 數 {len(items)} < 20，樣本不足跳過")
+        return None
+
+    payload_json = json.dumps(items, ensure_ascii=False, indent=1)
+    prompt = (
+        "你是台股 PTT 評論聚類分析師。以下是今日 PTT 股票版針對熱門個股的評論聚合資料（每筆標有時間、個股標籤）。\n\n"
+        "請把這些評論依「討論主題」聚類，自由命名主題，產出 4-10 個主題。\n\n"
+        "輸出格式嚴格為 JSON（不要加 markdown code block、不要加解釋文字）：\n"
+        '{"themes": [{"name": "主題名", "bullets": ["討論點描述", "..."]}]}\n\n'
+        "主題命名規則：\n"
+        "- 要具體到當日議題，禁用通用詞（「個股討論」「市場觀點」「情緒宣洩」）\n"
+        "- 10-25 中文字，可帶 emoji 開頭\n"
+        "- 範例：「台積電多空拉扯與護盤喊話」「ABF族群集體飆漲停」「川普議題影響盤面情緒」\n\n"
+        "bullet 規則：\n"
+        "- 每主題 2-4 條\n"
+        "- 每條 30-70 中文字，陳述觀察到的討論方向、人物、族群現象\n"
+        "- 保留 PTT 哏（老蘇/糖漿/GG/川寶/龍哥/聾割/嘎多/歐印），不要正式化\n"
+        "- 禁止照抄原文、禁止加分析建議、禁止加免責聲明、禁止用「成員/群友/鄉民表示」等代稱\n\n"
+        f"資料（共 {len(items)} 則評論，{stock_count} 檔個股）：\n{payload_json}\n"
+    )
+
+    try:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
+        payload = {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {
+                "temperature": 0.7,
+                "maxOutputTokens": 2048,
+                "thinkingConfig": {"thinkingBudget": 0},
+            },
+        }
+        resp = requests.post(url, json=payload, timeout=30)
+        if resp.status_code != 200:
+            print(f"⚠️ 主題 digest：Gemini HTTP {resp.status_code} - {resp.text[:200]}")
+            return None
+        raw_text = resp.json().get("candidates", [{}])[0].get("content", {}).get("parts", [{}])[0].get("text", "").strip()
+        if not raw_text:
+            print("⚠️ 主題 digest：Gemini 回空字串")
+            return None
+        if raw_text.startswith("```"):
+            raw_text = re.sub(r"^```(?:json)?\s*", "", raw_text)
+            raw_text = re.sub(r"\s*```$", "", raw_text)
+        themes_data = json.loads(raw_text)
+    except json.JSONDecodeError as e:
+        print(f"⚠️ 主題 digest：JSON 解析失敗 - {e}")
+        return None
+    except Exception as e:
+        print(f"⚠️ 主題 digest：{e}")
+        return None
+
+    target_dt = get_market_target_date()
+    out = {
+        "meta": {
+            "date": target_dt.strftime("%Y-%m-%d"),
+            "total_comments": len(items),
+            "total_stocks": stock_count,
+            "model": "gemini-2.5-flash",
+        },
+        "themes": themes_data.get("themes", []),
+    }
+    with open("topic_digest.json", "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=2)
+
+    # 渲染 TG 文字
+    lines = [
+        f"🗣️ PTT 股票版 {target_dt.strftime('%m/%d')} 討論熱點",
+        f"共 {len(items)} 則評論 / {stock_count} 檔個股",
+        "",
+    ]
+    for t in themes_data.get("themes", []):
+        lines.append(f"🏷️ {t.get('name', '')}")
+        for b in t.get("bullets", []):
+            lines.append(f"  • {b}")
+        lines.append("")
+    digest_text = "\n".join(lines).rstrip() + "\n"
+    with open("tg_topic_digest.txt", "w", encoding="utf-8") as f:
+        f.write(digest_text)
+
+    print(f"✅ 主題 digest：{len(themes_data.get('themes', []))} 個主題寫入 topic_digest.json / tg_topic_digest.txt")
+
+    # Telegram 推送（和主 digest 同樣的 window）
+    now_hour = get_tw_now().hour
+    is_github_actions = os.environ.get("GITHUB_ACTIONS", "").lower() in ("true", "1")
+    force_push = os.environ.get("FORCE_TG_PUSH", "").strip().lower() in ("1", "true", "yes")
+    is_valid_push_window = is_github_actions or force_push or (now_hour >= 20 or now_hour < 9)
+
+    bot_token = os.environ.get("TELEGRAM_BOT_TOKEN") or "8837287745:AAGq7-ZQKt_PwzowODDbpc4pzdDhoyfcw1k"
+    chat_id = os.environ.get("TELEGRAM_CHAT_ID") or "1815627011"
+    if bot_token and chat_id and is_valid_push_window:
+        try:
+            tg_url = f"https://api.telegram.org/bot{bot_token}/sendMessage"
+            requests.post(tg_url, json={"chat_id": chat_id, "text": digest_text}, timeout=10)
+            print("✅ 主題 digest 已推送至 Telegram")
+        except Exception as e:
+            print(f"⚠️ 主題 digest Telegram 推播失敗: {e}")
+
+    return out
+
 def main():
     print("Fetching Chat URLs...")
     urls = find_chat_urls()
@@ -1397,9 +1523,10 @@ def main():
     margin_data, margin_summary = get_margin_data()
     
     res, market_data = analyze(all_comments, stocks, valuations, sectors, price_data, inst_data, inst_summary, margin_data, margin_summary)
-    
+
     generate_tg_digest(res, market_data)
-    
+    generate_topic_digest(res, market_data)
+
     if len(res) == 0:
         print("⚠️ 警告：本次抓取未比對出熱門標的，啟動安全防護機制，保留前次完整標的與歷程數據！")
     else:
